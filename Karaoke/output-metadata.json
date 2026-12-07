@@ -11,15 +11,9 @@
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-<<<<<<< HEAD
-      "versionCode": 14,
-      "versionName": "1.6",
+      "versionCode": 15,
+      "versionName": "1.7",
       "outputFile": "app-debug.apk"
-=======
-      "versionCode": 13,
-      "versionName": "1.5",
-      "outputFile": "https://github.com/reykorn2010/serverLink/raw/refs/heads/main/Karaoke/app-debug.apk"
->>>>>>> 19ab64777185bc9e3eae5ae10c81ba867b6e7ad7
     }
   ],
   "elementType": "File",
