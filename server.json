@@ -1,5 +1,5 @@
 {
   "local": "http://192.168.2.30:8000/",
-  "online": "https://archive-portland-closure-cached.trycloudflare.com/",
+  "online": "",
   "update": "https://raw.githubusercontent.com/reykorn2010/serverLink/refs/heads/main/output-metadata.json"
 }
